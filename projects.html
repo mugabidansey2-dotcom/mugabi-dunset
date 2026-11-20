@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta property="og:title" content="Mugabi Dunset | Projects &amp; Portfolio">
+    <meta property="og:description" content="Explore projects by Mugabi Dunset, including web development, software and creative technology work.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mugabidansey2-dotcom.github.io/mugabi-dunset/projects.html">
+    <link rel="canonical" href="https://mugabidansey2-dotcom.github.io/mugabi-dunset/projects.html">
+    <meta name="description" content="Explore projects by Mugabi Dunset, including web development, software and creative technology work.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mugabi Dunset | Projects &amp; Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dark.css">
+    <link rel="stylesheet" href="intro.css">
+    <link rel="stylesheet" href="superpowers.css">
+    <link rel="stylesheet" href="motion.css">
+    <script>try{if(sessionStorage.getItem('curtain'))document.documentElement.classList.add('curtain-in','skip-loader')}catch(e){}</script>
+</head>
+<body>
+    <!-- Loading screen -->
+    <div id="loading-screen">
+        <div class="logo-wrap">
+            <svg viewBox="0 0 680 280" role="img" xmlns="http://www.w3.org/2000/svg">
+                <title>Mugabi Dunset</title>
+                <g transform="translate(150,140)">
+                    <circle cx="0" cy="0" r="46" fill="#0C447C"/>
+                    <path d="M-20 -14 L18 -18 M18 -18 L0 16 M0 16 L-20 -14"
+                          fill="none" stroke="#5DCAA5" stroke-width="2"
+                          stroke-dasharray="6 4" class="logo-signal"/>
+                    <g fill="#EF9F27">
+                        <circle class="logo-pulse-node" cx="-20" cy="-14" r="4"/>
+                        <circle class="logo-pulse-node" cx="18" cy="-18" r="4"/>
+                        <circle class="logo-pulse-node" cx="0" cy="16" r="4"/>
+                    </g>
+                    <circle cx="0" cy="0" r="46" fill="none" stroke="#042C53" stroke-width="2"/>
+                </g>
+                <circle class="logo-ring" cx="150" cy="140" r="58" fill="none"
+                        stroke="#5DCAA5" stroke-width="1" stroke-dasharray="3 10" opacity="0.6"/>
+                <text class="logo-bracket" x="230" y="118" font-family="'Courier New', monospace"
+                      font-size="30" font-weight="400" fill="#7F77DD">&lt;</text>
+                <text x="255" y="130" font-family="Arial, Helvetica, sans-serif"
+                      font-size="50" font-weight="600" fill="#ffffff">Mugabi</text>
+                <text x="255" y="185" font-family="Arial, Helvetica, sans-serif"
+                      font-size="50" font-weight="600" fill="#5DCAA5">Dunset</text>
+                <text class="logo-bracket logo-bracket-right" x="590" y="185"
+                      font-family="'Courier New', monospace"
+                      font-size="30" font-weight="400" fill="#7F77DD">/&gt;</text>
+                <path class="logo-trace" d="M255 200 h60 v10 h60 v-10 h60 v10 h30"
+                      fill="none" stroke="#EF9F27" stroke-width="3"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+        <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+
+    <!-- Particle canvas background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Glowing cursor -->
+    <div id="cursor-glow"></div>
+
+    <!-- Scroll progress bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" aria-label="Back to top">↑</button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="Mugabi Dunset" class="site-logo" /></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Projects Section -->
+    <section class="projects-content">
+        <div class="container">
+            <h2 data-type-title="My Projects">My Projects</h2>
+            <p class="section-intro">A mix of web development and graphic design work — from live websites to Behance showcases.</p>
+
+            <div class="projects-grid">
+
+                <!-- Project 1 — SDAC Bugema Website -->
+                <div class="project-card">
+                    <div class="project-image-wrap">
+                        <img src="images/sdac-bugema.jpg" alt="SDA Church Bugema University Website" />
+                    </div>
+                    <div class="project-info">
+                        <h3>SDA Church Bugema University</h3>
+                        <p class="tech-stack">HTML • CSS • JavaScript • WordPress</p>
+                        <p class="project-description">A responsive digital ministry website for the Seventh-day Adventist Church at Bugema University. I contributed to the design and development of this live site serving the campus community.</p>
+                        <div class="project-links">
+                            <a href="https://sdac.bugemauniv.ac.ug/" class="link-btn" target="_blank" rel="noopener noreferrer">Live Site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 — Graphic Design -->
+                <div class="project-card">
+                    <div class="project-image-wrap">
+                        <img src="images/bugema-new-month.jpg" onerror="this.onerror=null;this.src='images/gallery/month.jpg'" alt="Graphic Design Portfolio" />
+                    </div>
+                    <div class="project-info">
+                        <h3>Graphic Design Portfolio</h3>
+                        <p class="tech-stack">Branding • Layouts • Digital Visuals</p>
+                        <p class="project-description">A collection of graphic design work including branding, layout design, and digital visuals. Crafted with attention to detail and a strong visual identity system.</p>
+                        <div class="project-links">
+                            <a href="https://www.behance.net/mugabidansey" class="link-btn" target="_blank" rel="noopener noreferrer">View on Behance</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 — Creative Design Showcase -->
+                <div class="project-card">
+                    <div class="project-image-wrap">
+                        <img src="images/bugema-semester.jpg.jpg" alt="Creative Design Showcase" />
+                    </div>
+                    <div class="project-info">
+                        <h3>Creative Design Showcase</h3>
+                        <p class="tech-stack">Editorial • Bold Concepts • Modern Visuals</p>
+                        <p class="project-description">Editorial and bold modern visual concepts showcasing creative direction, typography, and composition. Designed to communicate ideas with clarity and impact.</p>
+                        <div class="project-links">
+                            <a href="https://www.behance.net/mugabidansey" class="link-btn" target="_blank" rel="noopener noreferrer">View on Behance</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 — Visual Communication -->
+                <div class="project-card">
+                    <div class="project-image-wrap">
+                        <img src="images/visual-communication/wedding-meeting-3.jpg" alt="Wedding meeting poster designed for John and Joy" />
+                    </div>
+                    <div class="project-info">
+                        <h3>Visual Communication</h3>
+                        <p class="tech-stack">Storytelling • Campaigns • Social Design</p>
+                        <p class="project-description">Visual storytelling through campaigns and social media design. Work focused on connecting with audiences using compelling imagery, colour, and layout.</p>
+                        <div class="project-links">
+                            <button type="button" class="link-btn" data-open-gallery="vc">View gallery (11)</button>
+                            <a href="https://www.behance.net/mugabidansey" class="link-btn" target="_blank" rel="noopener noreferrer">View on Behance</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 — Divah Bakes -->
+                <div class="project-card">
+                    <div class="project-image-wrap">
+                        <img src="images/divah-bakes.jpg.jpg" alt="Divah Bakes Flyer Design" />
+                    </div>
+                    <div class="project-info">
+                        <h3>Divah Bakes — Brand Flyer</h3>
+                        <p class="tech-stack">Graphic Design • Branding • Print Design</p>
+                        <p class="project-description">A promotional brand flyer designed for Divah Bakes, a local bakery. Clean layout, bold typography and appetising visuals crafted to attract customers and communicate the brand's offerings.</p>
+                        <div class="project-links">
+                            <a href="https://www.behance.net/mugabidansey" class="link-btn" target="_blank" rel="noopener noreferrer">View on Behance</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 MUGABI DUNSET. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com/mugabidansey2-dotcom" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/mugabi-dunset-696808397/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.instagram.com/dansetdannie/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.threads.com/@dansetdannie" target="_blank" rel="noopener noreferrer">Threads</a>
+                <a href="https://www.behance.net/mugabidansey" target="_blank" rel="noopener noreferrer">Behance</a>
+            </div>
+        </div>
+    </footer>
+    <script src="superpowers.js"></script>
+    <script src="typing.js"></script>
+    <script src="audio.js"></script>
+    <script src="danny-ai.js"></script>
+    <script type="application/json" id="vc-data">
+[
+  {
+    "src": "images/visual-communication/wedding-meeting-3.jpg",
+    "cat": "Weddings",
+    "cap": "Wedding meeting poster",
+    "alt": "Wedding meeting poster for John and Joy showing the couple, with date, time and venue",
+    "w": 1133,
+    "h": 1133
+  },
+  {
+    "src": "images/visual-communication/wedding-meeting-2.jpg",
+    "cat": "Weddings",
+    "cap": "Wedding meeting poster",
+    "alt": "Second wedding meeting poster for John and Joy with the couple posing together",
+    "w": 1133,
+    "h": 1133
+  },
+  {
+    "src": "images/visual-communication/wedding-launch.jpg",
+    "cat": "Weddings",
+    "cap": "Wedding launch invitation",
+    "alt": "Wedding launch invitation with gold rings, flowers and hearts",
+    "w": 1133,
+    "h": 1133
+  },
+  {
+    "src": "images/visual-communication/graduation-mirror.jpg",
+    "cat": "Graduation",
+    "cap": "Graduation campaign",
+    "alt": "Graduation campaign graphic showing a campus building reflected in a car side mirror",
+    "w": 1254,
+    "h": 1254
+  },
+  {
+    "src": "images/visual-communication/graduation-buckle.jpg",
+    "cat": "Graduation",
+    "cap": "Graduation countdown",
+    "alt": "Graduation countdown graphic with a seat belt theme and live-stream details",
+    "w": 1118,
+    "h": 1400
+  },
+  {
+    "src": "images/visual-communication/volleyball-men.jpg",
+    "cat": "Sports",
+    "cap": "Volleyball friendly match poster",
+    "alt": "Volleyball friendly match poster in black and white with orange script lettering",
+    "w": 1400,
+    "h": 1400
+  },
+  {
+    "src": "images/visual-communication/volleyball-women.jpg",
+    "cat": "Sports",
+    "cap": "Volleyball friendly match poster",
+    "alt": "Volleyball friendly match poster featuring a team in yellow kits",
+    "w": 1400,
+    "h": 1400
+  },
+  {
+    "src": "images/visual-communication/admissions-theology.jpg",
+    "cat": "Admissions and campus",
+    "cap": "School of Theology admissions",
+    "alt": "School of Theology admissions poster on a deep blue background",
+    "w": 1400,
+    "h": 1400
+  },
+  {
+    "src": "images/visual-communication/loan-scheme.jpg",
+    "cat": "Admissions and campus",
+    "cap": "Loan scheme reminder",
+    "alt": "Countdown reminder poster for loan scheme applications",
+    "w": 1400,
+    "h": 1400
+  },
+  {
+    "src": "images/visual-communication/share-memories.jpg",
+    "cat": "Admissions and campus",
+    "cap": "Call for graduation photos",
+    "alt": "Poster inviting students to share graduation photos and stories",
+    "w": 1400,
+    "h": 1384
+  },
+  {
+    "src": "images/visual-communication/spectrum-team.jpg",
+    "cat": "Admissions and campus",
+    "cap": "Photo session announcement",
+    "alt": "Spectrum team photo session announcement with a camera on a tripod",
+    "w": 1400,
+    "h": 1400
+  }
+]
+    </script>
+    <script src="motion.js"></script>
+</body>
+</html>

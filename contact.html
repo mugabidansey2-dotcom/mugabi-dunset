@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta property="og:title" content="Contact Mugabi Dunset | IT Student &amp; Developer">
+    <meta property="og:description" content="Contact Mugabi Dunset for technology, web development and creative digital projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mugabidansey2-dotcom.github.io/mugabi-dunset/contact.html">
+    <link rel="canonical" href="https://mugabidansey2-dotcom.github.io/mugabi-dunset/contact.html">
+    <meta name="description" content="Contact Mugabi Dunset for technology, web development and creative digital projects.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Mugabi Dunset | IT Student &amp; Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dark.css">
+    <link rel="stylesheet" href="intro.css">
+    <link rel="stylesheet" href="superpowers.css">
+    <link rel="stylesheet" href="motion.css">
+    <script>try{if(sessionStorage.getItem('curtain'))document.documentElement.classList.add('curtain-in','skip-loader')}catch(e){}</script>
+</head>
+<body>
+    <!-- Loading screen -->
+    <div id="loading-screen">
+        <div class="logo-wrap">
+            <svg viewBox="0 0 680 280" role="img" xmlns="http://www.w3.org/2000/svg">
+                <title>Mugabi Dunset</title>
+                <g transform="translate(150,140)">
+                    <circle cx="0" cy="0" r="46" fill="#0C447C"/>
+                    <path d="M-20 -14 L18 -18 M18 -18 L0 16 M0 16 L-20 -14"
+                          fill="none" stroke="#5DCAA5" stroke-width="2"
+                          stroke-dasharray="6 4" class="logo-signal"/>
+                    <g fill="#EF9F27">
+                        <circle class="logo-pulse-node" cx="-20" cy="-14" r="4"/>
+                        <circle class="logo-pulse-node" cx="18" cy="-18" r="4"/>
+                        <circle class="logo-pulse-node" cx="0" cy="16" r="4"/>
+                    </g>
+                    <circle cx="0" cy="0" r="46" fill="none" stroke="#042C53" stroke-width="2"/>
+                </g>
+                <circle class="logo-ring" cx="150" cy="140" r="58" fill="none"
+                        stroke="#5DCAA5" stroke-width="1" stroke-dasharray="3 10" opacity="0.6"/>
+                <text class="logo-bracket" x="230" y="118" font-family="'Courier New', monospace"
+                      font-size="30" font-weight="400" fill="#7F77DD">&lt;</text>
+                <text x="255" y="130" font-family="Arial, Helvetica, sans-serif"
+                      font-size="50" font-weight="600" fill="#ffffff">Mugabi</text>
+                <text x="255" y="185" font-family="Arial, Helvetica, sans-serif"
+                      font-size="50" font-weight="600" fill="#5DCAA5">Dunset</text>
+                <text class="logo-bracket logo-bracket-right" x="590" y="185"
+                      font-family="'Courier New', monospace"
+                      font-size="30" font-weight="400" fill="#7F77DD">/&gt;</text>
+                <path class="logo-trace" d="M255 200 h60 v10 h60 v-10 h60 v10 h30"
+                      fill="none" stroke="#EF9F27" stroke-width="3"
+                      stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+        <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+
+    <!-- Particle canvas background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Glowing cursor -->
+    <div id="cursor-glow"></div>
+
+    <!-- Scroll progress bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" aria-label="Back to top">↑</button>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.png" alt="Mugabi Dunset" class="site-logo" /></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-content">
+        <div class="container">
+            <h2 data-type-title="Get In Touch">Get In Touch</h2>
+            <p class="section-intro">Feel free to reach out to me for any inquiries or collaboration opportunities.</p>
+
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h3>Send Me a Message</h3>
+                    <p class="whatsapp-note">Your message will open in WhatsApp so I receive it instantly. 💬</p>
+                    <form class="contact-form" id="whatsapp-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn whatsapp-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:8px;">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                            Send via WhatsApp
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+
+                    <div class="info-item">
+                        <h4>WhatsApp</h4>
+                        <p><a href="https://wa.me/256757908094" target="_blank" rel="noopener noreferrer">+256 757 908 094</a></p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>Location</h4>
+                        <p>Bugema, Uganda</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>Follow Me</h4>
+                        <div class="social-follow">
+                            <a href="https://github.com/mugabidansey2-dotcom" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="https://www.linkedin.com/in/mugabi-dunset-696808397/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                            <a href="https://www.instagram.com/dansetdannie/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                            <a href="https://www.threads.com/@dansetdannie" target="_blank" rel="noopener noreferrer">Threads</a>
+                            <a href="https://www.behance.net/mugabidansey" target="_blank" rel="noopener noreferrer">Behance</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 MUGABI DUNSET. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://github.com/mugabidansey2-dotcom" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/mugabi-dunset-696808397/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.instagram.com/dansetdannie/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.threads.com/@dansetdannie" target="_blank" rel="noopener noreferrer">Threads</a>
+                <a href="https://www.behance.net/mugabidansey" target="_blank" rel="noopener noreferrer">Behance</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('whatsapp-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name    = document.getElementById('name').value.trim();
+            const email   = document.getElementById('email').value.trim();
+            const subject = document.getElementById('subject').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            const text = `*New message from your portfolio website*\n\n*Name:* ${name}\n*Email:* ${email}\n*Subject:* ${subject}\n\n*Message:*\n${message}`;
+            const encoded = encodeURIComponent(text);
+            window.open(`https://wa.me/256757908094?text=${encoded}`, '_blank');
+        });
+    </script>
+    <script src="superpowers.js"></script>
+    <script src="typing.js"></script>
+    <script src="audio.js"></script>
+    <script src="danny-ai.js"></script>
+    <script src="motion.js"></script>
+</body>
+</html>
